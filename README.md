@@ -36,7 +36,7 @@ die `app-*.webp` durch diese ersetzen (gleiche Dateinamen, Hochformat 600 × 130
    je zweimal `BREVO_FORMULAR_URL_DE` bzw. `BREVO_FORMULAR_URL_FR` ersetzen und bei beiden Formularen
    `disabled` am `<fieldset>` sowie die Zeile «Die Anmeldung öffnet in Kürze» entfernen.
    Die Feldnamen (`EMAIL`, `OPT_IN`, `email_address_check`, `locale`, `html_type`) mit dem Code von Brevo
-   vergleichen.
+   vergleichen. Brevo sendet kein `OPT_IN`; das Einwilligungs-Kästchen prüft nur der Browser.
 5. In Brevo bei Kampagnen **Öffnungs- und Klick-Tracking ausschalten** (so steht es in der
    Datenschutzerklärung) und die Liste spätestens sechs Monate nach dem Launch löschen.
 
