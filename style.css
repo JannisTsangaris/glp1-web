@@ -100,16 +100,7 @@ p { margin: 0 0 1em; }
   .bild-telefon img { width: 260px; }
 }
 
-/* ---------- Warteliste ---------- */
-.warteliste { margin-top: 1.6rem; max-width: 34rem; }
-.warteliste fieldset { border: 0; padding: 0; margin: 0; }
-.warteliste .reihe { display: flex; gap: .5rem; flex-wrap: wrap; }
-.warteliste input[type="email"] {
-  flex: 1 1 15rem; min-width: 0; font: inherit; color: var(--text);
-  padding: .85rem 1rem; border-radius: 12px; border: 1.5px solid var(--linie);
-  background: var(--bg);
-}
-.warteliste input[type="email"]:focus { border-color: var(--akzent); outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--mint) 45%, transparent); }
+/* ---------- Knopf ---------- */
 .knopf {
   display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
   font: inherit; font-weight: 650; text-decoration: none; cursor: pointer;
@@ -117,16 +108,9 @@ p { margin: 0 0 1em; }
   background: var(--akzent); color: var(--akzent-text);
 }
 .knopf:hover { filter: brightness(1.08); text-decoration: none; }
-.warteliste .einwilligung { display: flex; gap: .6rem; align-items: flex-start; margin-top: .85rem; font-size: .88rem; color: var(--gedaempft); line-height: 1.45; }
-.warteliste .einwilligung input { width: 1.15rem; height: 1.15rem; margin: .12rem 0 0; flex: none; accent-color: var(--akzent); }
-.warteliste .klein { font-size: .85rem; color: var(--gedaempft); margin: .6rem 0 0; }
-.warteliste fieldset:disabled { opacity: .55; }
-.warteliste .bald { font-size: .9rem; font-weight: 600; color: var(--akzent); margin: 0 0 .6rem; }
-/* Falle für Spam-Bots, für Menschen unsichtbar */
-.honig { position: absolute !important; left: -5000px !important; width: 1px; height: 1px; overflow: hidden; }
 
-/* App-Store-Platzhalter (bis die App live ist) */
-.app-store { display: flex; align-items: center; gap: .8rem; margin-top: 1.4rem; font-size: .9rem; color: var(--gedaempft); }
+/* Knopf und App-Store-Platzhalter (bis die App live ist) */
+.app-store { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1rem; margin-top: 1.8rem; font-size: .9rem; color: var(--gedaempft); }
 .app-store .platzhalter {
   display: inline-flex; align-items: center; gap: .45rem; font-weight: 600; color: var(--text);
   border: 1.5px dashed var(--linie); border-radius: 10px; padding: .45rem .8rem;
@@ -223,9 +207,9 @@ p { margin: 0 0 1em; }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { color: var(--gedaempft); margin: .8rem 0 0; }
 
-/* Abschluss mit zweiter Anmeldung */
+/* Abschluss */
 .abschluss { text-align: center; background: var(--flaeche); border-radius: 28px; padding: 4rem 1.5rem; }
-.abschluss .warteliste { margin-left: auto; margin-right: auto; text-align: left; }
+.abschluss .app-store { justify-content: center; }
 .abschluss p { color: var(--gedaempft); }
 
 /* ---------- Fusszeile ---------- */
@@ -237,14 +221,10 @@ p { margin: 0 0 1em; }
 .fuss .hinweis-med { margin-top: .8rem; max-width: 36em; }
 @media (max-width: 680px) { .fuss .huelle { grid-template-columns: 1fr; } .fuss nav { justify-content: flex-start; } }
 
-/* ---------- Textseiten (Datenschutz, Impressum, Danke) ---------- */
+/* ---------- Textseiten (Datenschutz, Impressum) ---------- */
 .textseite { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; }
 .textseite h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
 .textseite h2 { font-size: 1.25rem; margin-top: 2.2rem; letter-spacing: -.01em; }
 .textseite li { margin-bottom: .3rem; }
 .stand { color: var(--gedaempft); font-size: .9rem; }
 .hinweis { border-left: 4px solid var(--akzent); padding: .7rem 1rem; background: color-mix(in srgb, var(--mint) 14%, transparent); border-radius: 0 10px 10px 0; }
-.bestaetigung { text-align: center; padding: 3rem 1.25rem 1rem; }
-.bestaetigung .symbol { width: 64px; height: 64px; margin: 0 auto 1.2rem; border-radius: 50%; background: color-mix(in srgb, var(--mint) 30%, transparent); display: grid; place-items: center; }
-.bestaetigung .symbol svg { width: 30px; height: 30px; stroke: var(--akzent); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.bestaetigung p { color: var(--gedaempft); max-width: 32em; margin-left: auto; margin-right: auto; }
