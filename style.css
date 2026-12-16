@@ -75,6 +75,7 @@ p { margin: 0 0 1em; }
 .kopf nav { display: flex; align-items: center; gap: 1.25rem; font-size: .95rem; }
 .kopf nav a { color: var(--text); text-decoration: none; }
 .kopf nav a:hover { color: var(--akzent); text-decoration: underline; }
+.kopf nav .sprache + .sprache { margin-left: -.75rem; }
 .kopf nav .sprache { border: 1.5px solid var(--linie); border-radius: 999px; padding: .2rem .7rem; font-weight: 600; font-size: .85rem; }
 @media (max-width: 640px) { .kopf nav .weg-mobil { display: none; } }
 
