@@ -4,14 +4,24 @@
     <loc>https://jannistsangaris.github.io/glp1-web/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://jannistsangaris.github.io/glp1-web/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://jannistsangaris.github.io/glp1-web/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jannistsangaris.github.io/glp1-web/en/"/>
   </url>
   <url>
     <loc>https://jannistsangaris.github.io/glp1-web/fr/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://jannistsangaris.github.io/glp1-web/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://jannistsangaris.github.io/glp1-web/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jannistsangaris.github.io/glp1-web/en/"/>
+  </url>
+  <url>
+    <loc>https://jannistsangaris.github.io/glp1-web/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jannistsangaris.github.io/glp1-web/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jannistsangaris.github.io/glp1-web/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jannistsangaris.github.io/glp1-web/en/"/>
   </url>
   <url><loc>https://jannistsangaris.github.io/glp1-web/datenschutz.html</loc></url>
   <url><loc>https://jannistsangaris.github.io/glp1-web/fr/confidentialite.html</loc></url>
+  <url><loc>https://jannistsangaris.github.io/glp1-web/en/privacy.html</loc></url>
   <url><loc>https://jannistsangaris.github.io/glp1-web/impressum.html</loc></url>
   <url><loc>https://jannistsangaris.github.io/glp1-web/fr/mentions-legales.html</loc></url>
+  <url><loc>https://jannistsangaris.github.io/glp1-web/en/imprint.html</loc></url>
 </urlset>
