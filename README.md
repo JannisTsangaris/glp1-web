@@ -14,7 +14,7 @@ Keine Skripte, keine Cookies, keine externen Schriften, keine Formulare. Eine Wa
 | `datenschutz.html` | `fr/confidentialite.html` | `en/privacy.html` | Datenschutzerklärung (App + Website) |
 | `impressum.html` | `fr/mentions-legales.html` | `en/imprint.html` | Impressum |
 
-Bilder in `assets/`: App-Ansichten (Beispieldaten, `app-*-de/fr/en.webp`), Vorschaubilder für geteilte
+Bilder in `assets/`: App-Ansichten (`app-*-de.webp` = echte TestFlight-Screenshots vom 16.12.2026, FR/EN noch Beispieldaten), Vorschaubilder für geteilte
 Links (`og-de/fr/en.png`), Favicon und Apple-Touch-Icon. Sobald echte Screenshots aus TestFlight vorliegen,
 die `app-*.webp` durch diese ersetzen (gleiche Dateinamen, Hochformat 600 × 1300 px).
 
