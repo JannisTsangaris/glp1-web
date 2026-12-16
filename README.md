@@ -1,6 +1,7 @@
 # Linevo – Website
 
-Statische Website für GitHub Pages: https://jannistsangaris.github.io/glp1-web/
+Statische Website für GitHub Pages: https://linevo.ch/ (die alte Adresse
+https://jannistsangaris.github.io/glp1-web/ leitet GitHub automatisch dorthin weiter).
 
 Keine Skripte, keine Cookies, keine externen Schriften. Die Warteliste ist ein normales HTML-Formular,
 das direkt an Brevo sendet (Double-Opt-in, Server in der EU).
@@ -27,9 +28,9 @@ die `app-*.webp` durch diese ersetzen (gleiche Dateinamen, Hochformat 600 × 130
    - Felder: nur **E-Mail** und ein **Opt-in-Feld** (Kontrollkästchen).
    - Liste: die passende Warteliste.
    - **Double-Opt-in** wählen («Doppelte Bestätigung»), Bestätigungsmail auf Deutsch, Französisch bzw. Englisch.
-   - Weiterleitung nach dem Absenden: `https://jannistsangaris.github.io/glp1-web/danke.html`
-     (FR: `.../glp1-web/fr/merci.html`, EN: `.../glp1-web/en/thanks.html`).
-   - Weiterleitung nach der Bestätigung: `.../glp1-web/bestaetigt.html` (FR: `.../glp1-web/fr/confirme.html`, EN: `.../glp1-web/en/confirmed.html`).
+   - Weiterleitung nach dem Absenden: `https://linevo.ch/danke.html`
+     (FR: `https://linevo.ch/fr/merci.html`, EN: `https://linevo.ch/en/thanks.html`).
+   - Weiterleitung nach der Bestätigung: `https://linevo.ch/bestaetigt.html` (FR: `https://linevo.ch/fr/confirme.html`, EN: `https://linevo.ch/en/confirmed.html`).
    - Unter **Teilen** die Variante **«Einfaches HTML» (Simple HTML)** wählen und die Adresse aus
      `action="https://….sibforms.com/serve/…"` kopieren.
 4. Die Adressen (DE, FR, EN) an Claude geben. Sie stehen im Generator (`FORMULAR_URL` in `seiten.py`,
@@ -40,7 +41,7 @@ die `app-*.webp` durch diese ersetzen (gleiche Dateinamen, Hochformat 600 × 130
 5. In Brevo bei Kampagnen **Öffnungs- und Klick-Tracking ausschalten** (so steht es in der
    Datenschutzerklärung) und die Liste spätestens sechs Monate nach dem Launch löschen.
 
-Hinweis: Als Absender eignet sich eine eigene Domain mit E-Mail (z. B. linevo.ch). Mit einer Gratis-Adresse
+Hinweis: Als Absender eine Adresse @linevo.ch verwenden und die Domain in Brevo authentifizieren. Mit einer Gratis-Adresse
 (z. B. Hotmail) landen Bestätigungsmails eher im Spam.
 
 ## Zum Launch (App ist live)
@@ -54,8 +55,6 @@ Hinweis: Als Absender eignet sich eine eigene Domain mit E-Mail (z. B. linevo.ch
 ## Offen
 
 - Kontakt-E-Mail: überall `KONTAKT_EMAIL` ersetzen (Impressum, Datenschutz, Fusszeile).
-- Eigene Domain (linevo.ch): in den Pages-Einstellungen eintragen (legt die Datei `CNAME` an) und im
-  Generator `BASIS` auf `https://linevo.ch/` setzen (ändert `<head>`-Angaben und `sitemap.xml`).
 
 ## Werberecht
 

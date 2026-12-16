@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://jannistsangaris.github.io/glp1-web/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jannistsangaris.github.io/glp1-web/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jannistsangaris.github.io/glp1-web/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jannistsangaris.github.io/glp1-web/en/"/>
+    <loc>https://linevo.ch/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linevo.ch/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linevo.ch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linevo.ch/en/"/>
   </url>
   <url>
-    <loc>https://jannistsangaris.github.io/glp1-web/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jannistsangaris.github.io/glp1-web/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jannistsangaris.github.io/glp1-web/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jannistsangaris.github.io/glp1-web/en/"/>
+    <loc>https://linevo.ch/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linevo.ch/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linevo.ch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linevo.ch/en/"/>
   </url>
   <url>
-    <loc>https://jannistsangaris.github.io/glp1-web/en/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jannistsangaris.github.io/glp1-web/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jannistsangaris.github.io/glp1-web/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jannistsangaris.github.io/glp1-web/en/"/>
+    <loc>https://linevo.ch/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linevo.ch/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://linevo.ch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linevo.ch/en/"/>
   </url>
-  <url><loc>https://jannistsangaris.github.io/glp1-web/datenschutz.html</loc></url>
-  <url><loc>https://jannistsangaris.github.io/glp1-web/fr/confidentialite.html</loc></url>
-  <url><loc>https://jannistsangaris.github.io/glp1-web/en/privacy.html</loc></url>
-  <url><loc>https://jannistsangaris.github.io/glp1-web/impressum.html</loc></url>
-  <url><loc>https://jannistsangaris.github.io/glp1-web/fr/mentions-legales.html</loc></url>
-  <url><loc>https://jannistsangaris.github.io/glp1-web/en/imprint.html</loc></url>
+  <url><loc>https://linevo.ch/datenschutz.html</loc></url>
+  <url><loc>https://linevo.ch/fr/confidentialite.html</loc></url>
+  <url><loc>https://linevo.ch/en/privacy.html</loc></url>
+  <url><loc>https://linevo.ch/impressum.html</loc></url>
+  <url><loc>https://linevo.ch/fr/mentions-legales.html</loc></url>
+  <url><loc>https://linevo.ch/en/imprint.html</loc></url>
 </urlset>
