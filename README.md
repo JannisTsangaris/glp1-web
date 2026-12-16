@@ -3,46 +3,20 @@
 Statische Website für GitHub Pages: https://linevo.ch/ (die alte Adresse
 https://jannistsangaris.github.io/glp1-web/ leitet GitHub automatisch dorthin weiter).
 
-Keine Skripte, keine Cookies, keine externen Schriften. Die Warteliste ist ein normales HTML-Formular,
-das direkt an Brevo sendet (Double-Opt-in, Server in der EU).
+Keine Skripte, keine Cookies, keine externen Schriften, keine Formulare. Eine Warteliste gibt es nicht
+(Entscheid 16.12.2026): Linevo geht im Januar 2027 direkt im App Store live. Kontakt: hello@linevo.ch.
 
 ## Seiten
 
 | Deutsch | Français | English | Inhalt |
 |---|---|---|---|
-| `index.html` | `fr/index.html` | `en/index.html` | Startseite mit Warteliste |
-| `danke.html` | `fr/merci.html` | `en/thanks.html` | Nach dem Absenden: «Bitte E-Mail bestätigen» |
-| `bestaetigt.html` | `fr/confirme.html` | `en/confirmed.html` | Nach Klick auf den Bestätigungslink |
-| `datenschutz.html` | `fr/confidentialite.html` | `en/privacy.html` | Datenschutzerklärung (App + Website + Warteliste) |
+| `index.html` | `fr/index.html` | `en/index.html` | Startseite |
+| `datenschutz.html` | `fr/confidentialite.html` | `en/privacy.html` | Datenschutzerklärung (App + Website) |
 | `impressum.html` | `fr/mentions-legales.html` | `en/imprint.html` | Impressum |
 
 Bilder in `assets/`: App-Ansichten (Beispieldaten, `app-*-de/fr/en.webp`), Vorschaubilder für geteilte
 Links (`og-de/fr/en.png`), Favicon und Apple-Touch-Icon. Sobald echte Screenshots aus TestFlight vorliegen,
 die `app-*.webp` durch diese ersetzen (gleiche Dateinamen, Hochformat 600 × 1300 px).
-
-## Warteliste mit Brevo einrichten (einmalig, ca. 10 Minuten)
-
-1. Konto auf https://www.brevo.com eröffnen (Gratis-Plan).
-2. **Kontakte → Listen**: drei Listen anlegen, «Warteliste DE», «Warteliste FR» und «Warteliste EN».
-3. **Kontakte → Formulare → Anmeldeformular erstellen** (je eines für DE, FR und EN):
-   - Felder: nur **E-Mail** und ein **Opt-in-Feld** (Kontrollkästchen).
-   - Liste: die passende Warteliste.
-   - **Double-Opt-in** wählen («Doppelte Bestätigung»), Bestätigungsmail auf Deutsch, Französisch bzw. Englisch.
-   - Weiterleitung nach dem Absenden: `https://linevo.ch/danke.html`
-     (FR: `https://linevo.ch/fr/merci.html`, EN: `https://linevo.ch/en/thanks.html`).
-   - Weiterleitung nach der Bestätigung: `https://linevo.ch/bestaetigt.html` (FR: `https://linevo.ch/fr/confirme.html`, EN: `https://linevo.ch/en/confirmed.html`).
-   - Unter **Teilen** die Variante **«Einfaches HTML» (Simple HTML)** wählen und die Adresse aus
-     `action="https://….sibforms.com/serve/…"` kopieren.
-4. Die Adressen (DE, FR, EN) an Claude geben. Sie stehen im Generator (`FORMULAR_URL` in `seiten.py`,
-   Kopie im Projektordner `website-quellen`); solange eine Adresse fehlt, ist das Formular dieser Sprache
-   gesperrt und zeigt «Die Anmeldung öffnet in Kürze».
-   Die Feldnamen (`EMAIL`, `OPT_IN`, `email_address_check`, `locale`, `html_type`) mit dem Code von Brevo
-   vergleichen. Brevo sendet kein `OPT_IN`; das Einwilligungs-Kästchen prüft nur der Browser.
-5. In Brevo bei Kampagnen **Öffnungs- und Klick-Tracking ausschalten** (so steht es in der
-   Datenschutzerklärung) und die Liste spätestens sechs Monate nach dem Launch löschen.
-
-Hinweis: Als Absender eine Adresse @linevo.ch verwenden und die Domain in Brevo authentifizieren. Mit einer Gratis-Adresse
-(z. B. Hotmail) landen Bestätigungsmails eher im Spam.
 
 ## Zum Launch (App ist live)
 
@@ -50,10 +24,7 @@ Hinweis: Als Absender eine Adresse @linevo.ch verwenden und die Domain in Brevo 
   Badge von Apple ersetzen (Anleitung als Kommentar im Code, Badge-Dateien von
   https://developer.apple.com/app-store/marketing/guidelines/).
 - Smart-App-Banner aktivieren: `<meta name="apple-itunes-app" content="app-id=…">` (im `<head>` vorbereitet).
-- Texte «Ab Januar 2027» und die Warteliste durch «Jetzt laden» ersetzen.
-
-## Offen
-
+- Texte «Ab Januar 2027» durch «Jetzt laden» ersetzen (Hero, Abschluss, Fragen).
 
 ## Werberecht
 
