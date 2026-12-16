@@ -54,7 +54,6 @@ Hinweis: Als Absender eine Adresse @linevo.ch verwenden und die Domain in Brevo 
 
 ## Offen
 
-- Kontakt-E-Mail: überall `KONTAKT_EMAIL` ersetzen (Impressum, Datenschutz, Fusszeile).
 
 ## Werberecht
 
