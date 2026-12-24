@@ -20,11 +20,10 @@ die `app-*.webp` durch diese ersetzen (gleiche Dateinamen, Hochformat 600 × 130
 
 ## Zum Launch (App ist live)
 
-- In `index.html`, `fr/index.html` und `en/index.html` den Platzhalter «App Store · Januar 2027» durch das offizielle
-  Badge von Apple ersetzen (Anleitung als Kommentar im Code, Badge-Dateien von
-  https://developer.apple.com/app-store/marketing/guidelines/).
-- Smart-App-Banner aktivieren: `<meta name="apple-itunes-app" content="app-id=…">` (im `<head>` vorbereitet).
-- Texte «Ab Januar 2027» durch «Jetzt laden» ersetzen (Hero, Abschluss, Fragen).
+Im Generator (`seiten.py`, Projektordner `website-quellen`) `APP_LIVE = True` setzen und die Seiten neu erzeugen.
+Dann zeigen alle Sprachen den App-Store-Knopf mit Link auf https://apps.apple.com/app/linevo-glp-1-gewicht-halten/id6848035035,
+das Smart-App-Banner in Safari (`apple-itunes-app`, App-ID 6848035035) und «Jetzt im App Store» statt «Bald».
+Liegt `assets/app-store-de/fr/en.svg` (offizielles Badge von Apple) im Repo, erscheint das Badge, sonst ein Textknopf.
 
 ## Werberecht
 
